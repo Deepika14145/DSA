@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0006-zigzag-conversion](https://github.com/Deepika14145/DSA/tree/master/0006-zigzag-conversion) |
 | [0020-valid-parentheses](https://github.com/Deepika14145/DSA/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/Deepika14145/DSA/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/Deepika14145/DSA/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/Deepika14145/DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Deepika14145/DSA/tree/master/0125-valid-palindrome) |
